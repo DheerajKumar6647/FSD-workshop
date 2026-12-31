@@ -1,0 +1,22 @@
+{
+  "name": "backend4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "Node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.22.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "graphql": "^17.1.0",
+    "graphql-http": "^1.23.3",
+    "mongoose": "^9.13.6"
+  }
+}
